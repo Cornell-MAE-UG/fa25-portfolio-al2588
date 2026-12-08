@@ -2,7 +2,7 @@
 layout: project
 title: Torque Wrench design report
 description: "MAE 3270 - Applying ANSYS to analyze the stress and deflection of a torque wrench and improve the design"
-image: /assets/images/ansys_stress_concentration-1.png
+image: /assets/images/ansys_stress_concentration.png
 
 ---
 ## MAE 3270 – Mechanics of Materials
@@ -89,17 +89,23 @@ The wrench is a cantilever bar with a 3/8 in square drive at one end and a 30 lb
 
 <!-- Add Fusion CAD images: top view, drive close-up, and thickness view, with dimensions labeled. -->
 <p align="center">
-  <img src="/fa25-portfolio-al2588/assets/images/torque_wrench_CAD.png" style="max-width:900px; width:100%; height:auto;" alt="Figure 1. Torque wrench CAD model">
+  <img src="/fa25-portfolio-al2588/assets/images/torque_wrench_CAD.png" style="max-width:900px; width:100%; height:auto;" alt="Figure 1. CAD model of the redesigned torque wrench.">
 </p>
+
+<p align="center"><em>Figure 1. CAD model of the redesigned torque wrench.</em></p>
 
 <!-- ![CAD top view](../images/torque-wrench-cad.png) -->
 <p align="center">
-  <img src="/fa25-portfolio-al2588/assets/images/torque_wrench_top.png" style="max-width:850px; width:100%; height:auto;" alt="Figure 2. Top view with dimensions">
+  <img src="/fa25-portfolio-al2588/assets/images/torque_wrench_top.png" style="max-width:850px; width:100%; height:auto;" alt="Figure 2. Top view of the torque wrench showing the key design dimensions.">
 </p>
 
+<p align="center"><em>Figure 2. Top view of the torque wrench showing the key design dimensions.</em></p>
+
 <p align="center">
-  <img src="/fa25-portfolio-al2588/assets/images/torque_wrench_drive.png" style="max-width:500px; width:100%; height:auto;" alt="Figure 3. Square drive geometry">
+  <img src="/fa25-portfolio-al2588/assets/images/torque_wrench_drive.png" style="max-width:500px; width:100%; height:auto;" alt="Figure 3. Close-up of the 3/8-inch square drive geometry.">
 </p>
+
+<p align="center"><em>Figure 3. Close-up of the 3/8-inch square drive geometry.</em></p>
 
 The sizing came from a cantilever model. A rated torque of <i>M</i> = 600 in-lbf at <i>L</i> = 20 in gives a tip force of 30 lbf.
 
@@ -136,12 +142,16 @@ The FEM was run in ANSYS Mechanical using US Customary units. The geometry consi
 
 <!-- Add screenshots of Force and Displacement details. -->
 <p align="center">
-  <img src="/fa25-portfolio-al2588/assets/images/ansys_force.png" style="max-width:800px; width:100%; height:auto;" alt="Figure 6. Applied force of 30 lbf">
+  <img src="/fa25-portfolio-al2588/assets/images/ansys_force.png" style="max-width:800px; width:100%; height:auto;" alt="Figure 4. Applied 30 lbf force at the load end in ANSYS Mechanical.">
 </p>
 
+<p align="center"><em>Figure 4. Applied 30 lbf force at the load end in ANSYS Mechanical.</em></p>
+
 <p align="center">
-  <img src="/fa25-portfolio-al2588/assets/images/ansys_support.png" style="max-width:700px; width:100%; height:auto;" alt="Figure 7. Fixed support boundary conditions">
+  <img src="/fa25-portfolio-al2588/assets/images/ansys_support.png" style="max-width:700px; width:100%; height:auto;" alt="Figure 5. Fixed support boundary conditions at the square drive.">
 </p>
+
+<p align="center"><em>Figure 5. Fixed support boundary conditions at the square drive.</em></p>
 
 <!-- ![ANSYS boundary conditions](../images/torque-wrench-boundary-conditions.png) -->
 
@@ -158,20 +168,28 @@ The FEM load point deflection is 1.24 in, which meets the 1 in requirement. The 
 
 <!-- Add full-bar normal stress contour, drive corner close-up, and probe screenshots for nodes 3856 and 3001. -->
 <p align="center">
-  <img src="/fa25-portfolio-al2588/assets/images/ansys_total_deformation.png" style="max-width:900px; width:100%; height:auto;" alt="Figure 9. Total deformation of the torque wrench">
+  <img src="/fa25-portfolio-al2588/assets/images/ansys_total_deformation.png" style="max-width:900px; width:100%; height:auto;" alt="Figure 6. Total deformation of the redesigned torque wrench under the rated torque of 600 in-lbf.">
 </p>
 
-<p align="center">
-  <img src="/fa25-portfolio-al2588/assets/images/ansys_normal_stress.png" style="max-width:900px; width:100%; height:auto;" alt="Figure 11. Normal stress distribution along the wrench">
-</p>
+<p align="center"><em>Figure 6. Total deformation of the redesigned torque wrench under the rated torque of 600 in-lbf.</em></p>
 
 <p align="center">
-  <img src="/fa25-portfolio-al2588/assets/images/ansys_stress_concentration.png" style="max-width:650px; width:100%; height:auto;" alt="Figure 12. Local stress concentration at the drive junction">
+  <img src="/fa25-portfolio-al2588/assets/images/ansys_normal_stress.png" style="max-width:900px; width:100%; height:auto;" alt="Figure 7. Longitudinal normal stress distribution along the redesigned torque wrench.">
 </p>
 
+<p align="center"><em>Figure 7. Longitudinal normal stress distribution along the redesigned torque wrench.</em></p>
+
 <p align="center">
-  <img src="/fa25-portfolio-al2588/assets/images/ansys_stress_probe.png" style="max-width:750px; width:100%; height:auto;" alt="Figure 13. Stress probe results compared with analytical beam theory">
+  <img src="/fa25-portfolio-al2588/assets/images/ansys_stress_concentration.png" style="max-width:650px; width:100%; height:auto;" alt="Figure 8. Local stress concentration at the junction between the square drive and the wrench handle.">
 </p>
+
+<p align="center"><em>Figure 8. Local stress concentration at the junction between the square drive and the wrench handle.</em></p>
+
+<p align="center">
+  <img src="/fa25-portfolio-al2588/assets/images/ansys_stress_probe.png" style="max-width:750px; width:100%; height:auto;" alt="Figure 9. Normal stress probe results used for comparison with analytical beam theory.">
+</p>
+
+<p align="center"><em>Figure 9. Normal stress probe results used for comparison with analytical beam theory.</em></p>
 
 
 <!-- ![Normal stress distribution](../images/torque-wrench-stress.png) -->
