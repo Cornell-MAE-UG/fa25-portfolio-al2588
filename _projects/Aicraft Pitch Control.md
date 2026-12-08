@@ -1,8 +1,8 @@
 ---
 layout: project
-title: Fluid Mechanical Dissection
-description: "MAE 3230 – Fluid Mechanical Dissection"
-image: /assets/images/78482.jpg
+title: Aircraft Pitch Control
+description: "MAE 3260 - Aircraft Pitch Control analysis"
+image: /assets/images/b-2-spirit.png
 
 ---
 ## MAE 3230 – Introductory Fluid Mechanics
