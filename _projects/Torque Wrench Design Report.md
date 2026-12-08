@@ -16,41 +16,30 @@ The baseline torque wrench uses M42 steel and is subjected to a rated torque of 
 | Parameter | Value |
 |---|---:|
 | Material | M42 steel |
-| Rated torque, $M$ | 600 in-lbf |
-| Load arm, $L$ | 16 in |
-| Width, $h$ | 0.45 in |
-| Thickness, $b$ | 0.50 in |
-| Young's modulus, $E$ | 32 Msi |
+| Rated torque, <i>M</i> | 600 in-lbf |
+| Load arm, <i>L</i> | 16 in |
+| Width, <i>h</i> | 0.45 in |
+| Thickness, <i>b</i> | 0.50 in |
+| Young's modulus, <i>E</i> | 32 Msi |
 | Poisson's ratio | 0.29 |
 
 #### Hand calculations
 
 The applied force is
 
-$$
-P=\frac{M}{L}=\frac{600}{16}=37.5\ \text{lbf}.
-$$
+<p align="center">P = M / L = 600 / 16 = 37.5 lbf.</p>
 
 The cross-sectional moment of inertia is
 
-$$
-I=\frac{bh^3}{12}=\frac{(0.50)(0.45)^3}{12}=0.003796875\ \text{in}^4.
-$$
+<p align="center">I = bh<sup>3</sup> / 12 = (0.50)(0.45)<sup>3</sup> / 12 = 0.003796875 in<sup>4</sup>.</p>
 
 The maximum nominal bending stress is
 
-$$
-\sigma_{\max}=\frac{Mc}{I}=\frac{6M}{bh^2}
-=\frac{6(600)}{(0.50)(0.45)^2}=35.56\ \text{ksi}.
-$$
+<p align="center">σ<sub>max</sub> = Mc / I = 6M / (bh<sup>2</sup>) = 6(600) / [(0.50)(0.45)<sup>2</sup>] = 35.56 ksi.</p>
 
 The load point deflection is
 
-$$
-\delta=\frac{PL^3}{3EI}=\frac{4ML^2}{Ebh^3}
-=\frac{4(600)(16)^2}{(32\times10^6)(0.50)(0.45)^3}
-=0.4214\ \text{in}.
-$$
+<p align="center">δ = PL<sup>3</sup> / (3EI) = 4ML<sup>2</sup> / (Ebh<sup>3</sup>) = 4(600)(16)<sup>2</sup> / [(32 × 10<sup>6</sup>)(0.50)(0.45)<sup>3</sup>] = 0.4214 in.</p>
 
 #### Finite element analysis (FEM)
 
@@ -65,9 +54,7 @@ The ANSYS baseline model gives a maximum longitudinal normal stress of 67,172 ps
 
 #### 1. How do the FEM and hand-calculated maximum normal stresses compare? If they differ significantly, why?
 
-$$
-\frac{67172-35555.56}{35555.56}\times100\%=88.9\%.
-$$
+<p align="center">(67,172 − 35,555.56) / 35,555.56 × 100% = 88.9%.</p>
 
 The maximum normal stress obtained from FEM was 67.172 ksi, approximately 88.9% higher than the analytical prediction of 35.56 ksi. This difference can be attributed to the local stress concentration at the junction between the square drive and the wrench handle, where the geometry changes abruptly. The analytical cantilever model assumes a uniform rectangular cross-section and does not account for localized stresses at the drive junction.
 
@@ -75,9 +62,7 @@ The FEM contour shows that the maximum tensile and compressive stresses occur ne
 
 #### 2. How do the FEM and hand-calculated displacements compare? If they differ, why?
 
-$$
-\frac{0.4667-0.4214}{0.4214}\times100\%\approx10.7\%.
-$$
+<p align="center">(0.4667 − 0.4214) / 0.4214 × 100% ≈ 10.7%.</p>
 
 The FEM predicts a load point deflection of 0.4667 in, approximately 10.7% greater than the hand-calculated deflection of 0.4214 in. One likely explanation is that the analytical cantilever model assumes a perfectly fixed cross-section, while the FEM constrains the square drive. Local deformation near the drive junction and shear deformation may contribute to the additional flexibility.
 
@@ -89,14 +74,14 @@ The final design is a 7075-T6 aluminum bar, 20.5 in long, 0.52 in wide and 0.68 
 
 ## Design and CAD
 
-The wrench is a cantilever bar with a 3/8 in square drive at one end and a 30 lbf load at the other. The load arm $L$ is measured from the drive center to the load point.
+The wrench is a cantilever bar with a 3/8 in square drive at one end and a 30 lbf load at the other. The load arm <i>L</i> is measured from the drive center to the load point.
 
 | Dimension | Value |
 |---|---:|
 | Bar length | 20.5 in |
 | Load arm (drive center to load point) | 20.0 in |
-| Bar width, $h$ (bending direction) | 0.52 in |
-| Bar thickness, $b$ | 0.68 in |
+| Bar width, <i>h</i> (bending direction) | 0.52 in |
+| Bar thickness, <i>b</i> | 0.68 in |
 | Drive square | 0.375 × 0.375 in |
 | Drive height above bar | 0.4 in |
 | Drive center from bar end | 0.5 in |
@@ -116,19 +101,13 @@ The wrench is a cantilever bar with a 3/8 in square drive at one end and a 30 lb
   <img src="/fa25-portfolio-al2588/assets/images/torque_wrench_drive.png" style="max-width:500px; width:100%; height:auto;" alt="Figure 3. Square drive geometry">
 </p>
 
-The sizing came from a cantilever model. A rated torque of $M=600$ in-lbf at $L=20$ in gives a tip force of 30 lbf.
+The sizing came from a cantilever model. A rated torque of <i>M</i> = 600 in-lbf at <i>L</i> = 20 in gives a tip force of 30 lbf.
 
-$$
-P=\frac{M}{L}=\frac{600}{20}=30\ \text{lbf}
-$$
+<p align="center">P = M / L = 600 / 20 = 30 lbf</p>
 
-$$
-\sigma=\frac{6M}{bh^2}=\frac{6(600)}{(0.68)(0.52)^2}\approx19.6\ \text{ksi}
-$$
+<p align="center">σ = 6M / (bh<sup>2</sup>) = 6(600) / [(0.68)(0.52)<sup>2</sup>] ≈ 19.6 ksi</p>
 
-$$
-\delta=\frac{4ML^2}{Ebh^3}=\frac{4(600)(20)^2}{(10\times10^6)(0.68)(0.52)^3}\approx1.00\ \text{in}
-$$
+<p align="center">δ = 4ML<sup>2</sup> / (Ebh<sup>3</sup>) = 4(600)(20)<sup>2</sup> / [(10 × 10<sup>6</sup>)(0.68)(0.52)<sup>3</sup>] ≈ 1.00 in</p>
 
 The allowable stress is the smallest of yield strength divided by 2, the fatigue strength at 100,000 cycles divided by 1.5, and the fracture limit for a 0.04 in crack. Fatigue controls at about 20 ksi. The hand-calculated safety factors are approximately 3.4 for strength, 3.1 for crack growth, and 1.5 for fatigue.
 
@@ -138,11 +117,11 @@ The bar is made of 7075-T6 aluminum. It combines high strength with low density,
 
 | Property | Value |
 |---|---:|
-| Young's modulus, $E$ | 10 Msi |
+| Young's modulus, <i>E</i> | 10 Msi |
 | Poisson's ratio | 0.33 |
 | Yield strength | 66.7 ksi |
-| Fatigue strength (100,000 cycles, $R=-1$) | Approximately 30 ksi |
-| Fracture toughness, $K_{IC}$ | 24.2 ksi√in |
+| Fatigue strength (100,000 cycles, <i>R</i> = −1) | Approximately 30 ksi |
+| Fracture toughness, <i>K</i><sub>IC</sub> | 24.2 ksi√in |
 | Density | 0.1 lb/in³ |
 
 Yield strength is used because 7075-T6 is ductile. The fatigue strength at 100,000 cycles sets the allowable stress because the wrench sees fully reversed loading of 600 in-lbf for that many cycles. The FEM uses the same Young's modulus and Poisson's ratio.
@@ -152,7 +131,7 @@ Yield strength is used because 7075-T6 is ductile. The fatigue strength at 100,0
 The FEM was run in ANSYS Mechanical using US Customary units. The geometry consists of three bodies: the bar and the drive split into two pieces, joined by bonded contact. All three use 7075-T6 aluminum.
 
 - **Fixed support:** Zero displacement (0, 0, 0 in) on eight faces of the drive.
-- **Load:** A 30 lbf force on the end face of the bar, applied by surface effect in the global -Z direction. The bar's 0.52 in width runs along Z, so the force bends it across $h$.
+- **Load:** A 30 lbf force on the end face of the bar, applied by surface effect in the global -Z direction. The bar's 0.52 in width runs along Z, so the force bends it across <i>h</i>.
 - **Mesh:** Global element size of 0.1 in, with a 0.04 in sizing on the drive.
 
 <!-- Add screenshots of Force and Displacement details. -->
